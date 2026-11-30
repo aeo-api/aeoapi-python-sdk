@@ -1,0 +1,80 @@
+{
+  "createBrand": {
+    "method": "POST",
+    "path": "/v2/brands",
+    "status": 201,
+    "request": {
+      "category_ids": [
+        "gcid:plumber"
+      ],
+      "domains": [
+        "example.com"
+      ],
+      "markets": [
+        {
+          "city": "Chicago",
+          "country": "US",
+          "language": "en"
+        }
+      ],
+      "name": "Example Plumbing"
+    },
+    "body": {
+      "data": {
+        "name": "Example Plumbing"
+      },
+      "meta": {}
+    }
+  },
+  "listBrands": {
+    "method": "GET",
+    "path": "/v2/brands",
+    "status": 200,
+    "body": {
+      "data": {
+        "items": []
+      },
+      "meta": {}
+    }
+  },
+  "updateBrand": {
+    "method": "PATCH",
+    "path": "/v2/brands/{brand_id}",
+    "status": 200,
+    "body": {
+      "data": {},
+      "meta": {}
+    }
+  },
+  "getVisibility": {
+    "method": "GET",
+    "path": "/v2/analytics/visibility",
+    "status": 200,
+    "body": {
+      "data": [],
+      "meta": {}
+    }
+  },
+  "getUsage": {
+    "method": "GET",
+    "path": "/v2/account",
+    "status": 200,
+    "body": {
+      "data": {
+        "remaining_units": 10
+      },
+      "meta": {}
+    }
+  },
+  "getJob": {
+    "method": "GET",
+    "path": "/v2/runs/{run_id}",
+    "status": 200,
+    "body": {
+      "data": {
+        "state": "completed"
+      },
+      "meta": {}
+    }
+  }
+}
